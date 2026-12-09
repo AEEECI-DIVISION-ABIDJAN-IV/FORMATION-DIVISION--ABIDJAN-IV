@@ -923,11 +923,7 @@
       const user = session && session.user ? session.user : null;
       const connecte = Boolean(user);
       await chargerRoles(user);
-<<<<<<< HEAD
       const peutLireReco = roles.conseiller;
-=======
-      const peutLireReco = roles.responsable || roles.conseiller;
->>>>>>> 089021a87339a4b1e5b4dddd905d22658955a1a1
 
       // Espace des responsables
       basculer("form-login", !connecte);
